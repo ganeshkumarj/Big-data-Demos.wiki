@@ -27,13 +27,14 @@ Verify both are empty by running SELECT * FROM ... queries and validate the unde
 There are two approaches are available to Load data to Hive tables:
            
            1. Move Files
-	     2. Load command
+	       2. Load command
 
-Move Files:
+**Move Files:**
 	Move local csv file to /user/hive/warehouse/geolocation directory and then verifying that this data is now accessible via its wrapper Hive table.
-	SELECT * FROM geolocation_stage LIMIT 100;
+	
+         `SELECT * FROM geolocation LIMIT 100;`
 
-Load Command:
+**Load Command:**
 	The following Hive command will initial the "front door" load operation.
 	Move local csv file to any path of HDFS
 	
