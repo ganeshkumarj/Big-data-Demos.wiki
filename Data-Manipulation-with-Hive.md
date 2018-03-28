@@ -1,5 +1,5 @@
 **Objective:**
-     Purpose of this document is to move local csv file to hdfs and do analysis and query using HIVE component.
+     Purpose of this document is to move local csv file to hdfs and importing RDBMS data to hdf or hive.
 
 Download geolocation.csv and trucks.csv from below link
      https://github.com/HortonworksUniversity/Essentials/blob/master/demos/hdfs/Geolocation.zip?raw=true
