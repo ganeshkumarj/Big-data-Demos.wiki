@@ -27,7 +27,7 @@ Verify both are empty by running SELECT * FROM ... queries and validate the unde
 There are two approaches are available to Load data to Hive tables:
            
            1. Move Files
-	   2. Load command
+	     2. Load command
 
 Move Files:
 	Move local csv file to /user/hive/warehouse/geolocation directory and then verifying that this data is now accessible via its wrapper Hive table.
