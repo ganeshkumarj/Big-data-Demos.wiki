@@ -67,7 +67,7 @@ Then you perform the import into the emps table
  --hive-table emps \
  --hive-import`
 
-`The second option (which looks more efficient)`
+**The second option (which looks more efficient)**
 
  With the command --hive-import which:
 
