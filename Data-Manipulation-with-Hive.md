@@ -1,4 +1,4 @@
-Objective:
+**Objective:**
      Purpose of this document is to move local csv file to hdfs and do analysis and query using HIVE component.
 
 Download geolocation.csv and trucks.csv from below link
