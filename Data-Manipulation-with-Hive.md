@@ -40,3 +40,45 @@ There are two approaches are available to Load data to Hive tables:
 	
 	LOAD DATA INPATH '/hdfs_folder/geolocation/trucks.csv' 
 	OVERWRITE INTO TABLE trucks;
+
+**Sqoop:**
+          Importing data from RDBMS to hdfs or hive.
+
+   There are two options to import a table from Oracle to Hive using Sqoop.
+
+**First Option:**
+The create-hive-table tool populates a Hive metastore with a definition for a table based on a database table previously imported to HDFS, or one planned to be imported. In the following example we are creating the table emps
+
+`$ sqoop create-hive-table \
+--connect jdbc:mysql://localhost/dualcore \
+--username training \
+--password training \
+--table employees \
+--hive-table emps`
+
+Then you perform the import into the emps table
+
+`$ sqoop import \
+ --connect jdbc:mysql://localhost/dualcore \
+ --username training \
+ --password training \
+ --m 1 \
+ --target-dir /queryresult \
+ --hive-table emps \
+ --hive-import`
+
+`The second option (which looks more efficient)`
+
+ With the command --hive-import which:
+
+1. Creates the table in Hive (metastore)
+2. Imports data from RDBMS to table’s directory in HDFS
+
+ `$ sqoop import \
+ --connect jdbc:mysql://localhost/dualcore \
+ --username training \
+ --password training \
+ --m 1 \
+ --target-dir /queryresult \
+ --table employees \
+ --hive-import`
