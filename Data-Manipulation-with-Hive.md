@@ -25,6 +25,7 @@ TBLPROPERTIES ("skip.header.line.count"="1");`
 Verify both are empty by running SELECT * FROM ... queries and validate the underlying /user/hive/warehouse folders were created the hdfs file with the table names 
 
 There are two approaches are available to Load data to Hive tables:
+           
            1. Move Files
 	   2. Load command
 
